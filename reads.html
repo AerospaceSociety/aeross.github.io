@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reads | AEROSS</title>
+  <meta name="description" content="Introductory aerospace notes and courses written by AEROSS alumni.">
+  <meta property="og:title" content="Reads | AEROSS">
+  <meta property="og:description" content="Introductory aerospace notes and courses written by AEROSS alumni.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#081224">
+  <link rel="icon" href="favicon.png">
+  <script>(function(){try{var t=localStorage.getItem("aeross-theme");if(t!=="dark"&&t!=="light"){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="css/aeross.css">
+</head>
+<body class="subpage">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="bar" id="topbar" aria-label="Primary navigation">
+    <a class="brand" href="index-2.html" aria-label="AEROSS home">
+      <img src="images/aeross.png" alt="AEROSS" width="101" height="24">
+    </a>
+    <button class="nav-burger" id="navBurger" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navWrap">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+        <line x1="4" y1="8" x2="20" y2="8"/><line x1="4" y1="16" x2="20" y2="16"/>
+      </svg>
+    </button>
+    <div class="nav-wrap" id="navWrap">
+      <div class="nav-links" id="navLinks">
+        <a href="index-2.html#about">About</a>
+        <a href="reads.html" aria-current="page">Reads</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="members.html">Members</a>
+        <a href="alumni.html">Alumni</a>
+        <a href="index-2.html#faculty">Faculty</a>
+        <a href="index-2.html#contact">Contact</a>
+      </div>
+      <div class="nav-controls">
+        <button class="pill-toggle" id="themeToggle" type="button" aria-pressed="false" title="Toggle dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+          <span id="themeLabel">Dark</span>
+        </button>
+        <button class="pill-toggle" id="snowToggle" type="button" aria-pressed="true" title="Toggle winter sky snowfall and animation">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"/>
+            <path d="M9.5 4.5L12 7l2.5-2.5M9.5 19.5L12 17l2.5 2.5"/>
+          </svg>
+          <span id="snowLabel">Winter sky</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <header class="page-banner" data-sky-host>
+    <div class="aurora holiday-fx" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <svg class="banner-arc" viewBox="0 0 1440 280" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <ellipse cx="720" cy="390" rx="760" ry="185" fill="none" stroke="#e8d5a6" stroke-opacity=".16" stroke-width="0.9" stroke-dasharray="4 8"/>
+      <ellipse cx="720" cy="390" rx="560" ry="150" fill="none" stroke="#e8d5a6" stroke-opacity=".10" stroke-width="0.8"/>
+      <path d="M 110,165 L 86,214 L 134,214 Z M 110,145 L 110,224" fill="none" stroke="#e8d5a6" stroke-opacity=".18" stroke-width="0.7" class="holiday-fx"/>
+      <path d="M 1330,165 L 1306,214 L 1354,214 Z M 1330,145 L 1330,224" fill="none" stroke="#e8d5a6" stroke-opacity=".18" stroke-width="0.7" class="holiday-fx"/>
+    </svg>
+    <div class="banner-inner">
+      <div class="breadcrumb"><a href="index-2.html">Home</a><span aria-hidden="true">/</span><span>Reads</span></div>
+      <h1>Reads</h1>
+      <div class="ornament" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1l2.2 8.8L23 12l-8.8 2.2L12 23l-2.2-8.8L1 12l8.8-2.2z"/></svg></div>
+      <p class="banner-sub">9 introductory notes and courses written by our alumni.</p>
+    </div>
+  </header>
+  <main id="main">
+    <div class="content-band">
+      <ul class="reads-list" id="readsList">
+        <li class="data-state">Loading articles…</li>
+      </ul>
+    </div>
+  <nav class="pager" aria-label="Page navigation">
+    <div class="pager-inner">
+      <a class="prev" href="index-2.html#about"><small>Previous</small><b>About us</b></a>
+      <a class="next" href="achievements.html"><small>Next</small><b>Achievements</b></a>
+    </div>
+  </nav>
+  </main>
+  <footer>
+    <svg class="garland" viewBox="0 0 1160 88" aria-hidden="true">
+      <path d="M 0,10 Q 193,56 386,14 Q 580,58 774,14 Q 967,56 1160,10" fill="none" stroke="#e8d5a6" stroke-opacity=".28" stroke-width="0.9"/>
+      <g transform="translate(110 29)">
+        <line x1="0" y1="-2" x2="0" y2="20" stroke="#e8d5a6" stroke-opacity=".45" stroke-width="0.8"/>
+        <circle cx="0" cy="27" r="7" fill="#182c4e" stroke="#e8d5a6" stroke-width="0.9"/>
+        <ellipse cx="0" cy="27" rx="13" ry="3.2" transform="rotate(-18 0 27)" fill="none" stroke="#e8d5a6" stroke-width="0.8"/>
+      </g>
+      <g transform="translate(245 33)">
+        <line x1="0" y1="0" x2="0" y2="14" stroke="#e8d5a6" stroke-opacity=".45" stroke-width="0.8"/>
+        <rect x="-2.5" y="13" width="5" height="3" rx="1" fill="#b79a62"/>
+        <circle cx="0" cy="23" r="7.5" fill="#276956" stroke="#7dc2ac" stroke-opacity=".55" stroke-width="0.8"/>
+        <circle cx="-2.2" cy="21" r="1.6" fill="#e8f5f0" opacity=".4"/>
+      </g>
+      <g transform="translate(386 14)">
+        <line x1="0" y1="0" x2="0" y2="22" stroke="#e8d5a6" stroke-opacity=".5" stroke-width="0.8"/>
+        <path d="M0 18 L2 25 L9 27 L2 29 L0 36 L-2 29 L-9 27 L-2 25 Z" fill="#e8d5a6"/>
+      </g>
+      <g transform="translate(510 34)">
+        <line x1="0" y1="-2" x2="0" y2="12" stroke="#e8d5a6" stroke-opacity=".45" stroke-width="0.8"/>
+        <path d="M0 12 L4 21 L4 31 L8 35 L4 35 L0 33 L-4 35 L-8 35 L-4 31 L-4 21 Z" fill="#f2ede1" stroke="#b79a62" stroke-width="0.7"/>
+        <circle cx="0" cy="22" r="1.8" fill="#a93b44"/>
+      </g>
+      <g transform="translate(650 35)">
+        <line x1="0" y1="-2" x2="0" y2="15" stroke="#e8d5a6" stroke-opacity=".45" stroke-width="0.8"/>
+        <rect x="-2.5" y="14" width="5" height="3" rx="1" fill="#b79a62"/>
+        <circle cx="0" cy="24" r="7.5" fill="#9d343d" stroke="#e8d5a6" stroke-opacity=".55" stroke-width="0.8"/>
+        <path d="M-4 24 Q0 20 4 24" fill="none" stroke="#e8d5a6" stroke-opacity=".65" stroke-width="0.7"/>
+      </g>
+      <g transform="translate(774 14)">
+        <line x1="0" y1="0" x2="0" y2="24" stroke="#e8d5a6" stroke-opacity=".5" stroke-width="0.8"/>
+        <path d="M0 20 L2.2 27.5 L9.5 29.5 L2.2 31.5 L0 39 L-2.2 31.5 L-9.5 29.5 L-2.2 27.5 Z" fill="#e8d5a6"/>
+      </g>
+      <g transform="translate(915 33)">
+        <line x1="0" y1="0" x2="0" y2="15" stroke="#e8d5a6" stroke-opacity=".45" stroke-width="0.8"/>
+        <rect x="-15" y="21" width="9" height="5" fill="#1d4d68" stroke="#8ec2d8" stroke-width="0.6"/>
+        <rect x="6" y="21" width="9" height="5" fill="#1d4d68" stroke="#8ec2d8" stroke-width="0.6"/>
+        <rect x="-5.5" y="17" width="11" height="13" rx="1" fill="#e8d5a6"/>
+      </g>
+      <g transform="translate(1048 28)">
+        <line x1="0" y1="0" x2="0" y2="17" stroke="#e8d5a6" stroke-opacity=".45" stroke-width="0.8"/>
+        <circle cx="0" cy="24" r="7" fill="none" stroke="#e8d5a6" stroke-width="0.9"/>
+        <circle cx="0" cy="24" r="2" fill="#f8f7f4"/>
+      </g>
+    </svg>
+    <div class="footer-inner">
+      <a href="https://www.facebook.com/aerossdpsrkp/" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <a href="https://www.instagram.com/aerospace_society/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.youtube.com/channel/UC7R-K_5I7W5RFnchzUX2vcw" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a href="https://www.linkedin.com/company/aeross-aerospace-society" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://celestecon.aeross.org/home" target="_blank" rel="noopener noreferrer">CelesteCon 2026</a>
+    </div>
+    <p class="footer-meta">© 2026 AEROSS · Aerospace Society, DPS R.K. Puram · Season’s greetings</p>
+  </footer>
+  <script src="js/data.js"></script>
+  <script src="js/aeross.js"></script>
+</body>
+</html>
