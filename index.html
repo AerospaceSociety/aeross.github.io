@@ -1,0 +1,2113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AEROSS | Aerospace Society, DPS R.K. Puram</title>
+    <link rel="icon" href="favicon.png" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Jost:wght@300;400&display=swap"
+    />
+    <style>
+      :root {
+        --navy: #0b1426;
+        --paper: #f8f7f4;
+        --ink: #141b2b;
+        --mute: #667085;
+        --gold: #b79a62;
+        --line: #dcd8ce;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        background: var(--paper);
+        color: var(--ink);
+        font:
+          300 16px/1.8 Jost,
+          system-ui,
+          sans-serif;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      a:focus-visible,
+      summary:focus-visible {
+        outline: 1px solid var(--gold);
+        outline-offset: 4px;
+      }
+      h1,
+      h2,
+      h3,
+      summary,
+      .lead {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-weight: 300;
+      }
+      .hero {
+        position: relative;
+        min-height: 100vh;
+        min-height: 100svh;
+        background: radial-gradient(
+          120% 90% at 50% 110%,
+          #1d3158,
+          var(--navy) 60%
+        );
+        color: #f4f1ea;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+      }
+      nav {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px 34px;
+        padding: 28px 20px;
+        font-size: 14px;
+        border-bottom: 1px solid #ffffff1f;
+      }
+      nav a:hover {
+        color: var(--gold);
+      }
+      .core {
+        position: relative;
+        z-index: 1;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 60px 24px;
+      }
+      h1 {
+        font-size: clamp(58px, 13vw, 176px);
+        line-height: 1;
+        letter-spacing: 0.16em;
+        margin-right: -0.16em;
+        text-transform: uppercase;
+      }
+      .core p {
+        font-family: "Cormorant Garamond", serif;
+        font-style: italic;
+        font-size: clamp(20px, 2.6vw, 30px);
+        color: #d9d4c7;
+      }
+      .core small {
+        color: var(--gold);
+        font-size: 14px;
+        margin-bottom: 18px;
+      }
+      .btn {
+        margin-top: 44px;
+        border: 1px solid var(--gold);
+        padding: 13px 34px;
+        font-size: 14px;
+        transition: 0.3s;
+      }
+      .btn:hover {
+        background: var(--gold);
+        color: var(--navy);
+      }
+      .orbits {
+        position: absolute;
+        left: 50%;
+        top: 54%;
+        width: max(1100px, 110vw);
+        transform: translate(-50%, -50%) rotate(-12deg);
+        fill: none;
+        stroke: var(--gold);
+        stroke-width: 0.6;
+        opacity: 0.45;
+        pointer-events: none;
+      }
+      section {
+        max-width: 1200px;
+        margin: auto;
+        padding: 120px 32px;
+        border-bottom: 1px solid var(--line);
+      }
+      header {
+        text-align: center;
+        margin-bottom: 64px;
+      }
+      header:after {
+        content: "";
+        display: block;
+        width: 48px;
+        height: 1px;
+        background: var(--gold);
+        margin: 22px auto 0;
+      }
+      h2 {
+        font-size: clamp(40px, 5.5vw, 68px);
+        line-height: 1.1;
+      }
+      h3 {
+        text-align: center;
+        font-size: 30px;
+        margin: 64px 0 28px;
+      }
+      .text {
+        max-width: 680px;
+        margin: 0 auto 72px;
+      }
+      .text p {
+        margin-bottom: 22px;
+      }
+      .text p:first-child {
+        font:
+          300 clamp(23px, 2.6vw, 30px)/1.5 "Cormorant Garamond",
+          serif;
+      }
+      .grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 48px 32px;
+      }
+      .grid figure {
+        width: 220px;
+        text-align: center;
+      }
+      .grid img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 3/4;
+        object-fit: cover;
+        border-radius: 999px 999px 0 0;
+        filter: saturate(0.75);
+        transition: filter 0.4s;
+      }
+      .grid figure:hover img {
+        filter: none;
+      }
+      figcaption {
+        padding-top: 16px;
+        line-height: 1.4;
+      }
+      figcaption b {
+        display: block;
+        font:
+          500 22px "Cormorant Garamond",
+          serif;
+      }
+      figcaption span {
+        display: block;
+        font-size: 13px;
+        color: var(--mute);
+      }
+      .photos {
+        gap: 28px;
+      }
+      .photos figure {
+        width: calc(50% - 14px);
+        min-width: 260px;
+      }
+      .photos img {
+        aspect-ratio: 3/2;
+        border-radius: 2px;
+      }
+      .photos b {
+        font-size: 19px;
+      }
+      ul {
+        list-style: none;
+        padding: 0;
+        max-width: 820px;
+        margin: auto;
+      }
+      li a {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 6px;
+        padding: 24px 0;
+        border-bottom: 1px solid var(--line);
+        transition: padding 0.3s;
+      }
+      li b {
+        font:
+          400 27px "Cormorant Garamond",
+          serif;
+      }
+      li span {
+        font-size: 13px;
+        color: var(--mute);
+      }
+      li a:hover {
+        padding-left: 12px;
+        border-color: var(--gold);
+      }
+      .scroll {
+        overflow: auto;
+        max-height: 560px;
+        border-block: 1px solid var(--ink);
+      }
+      table {
+        width: 100%;
+        min-width: 680px;
+        border-collapse: collapse;
+        font-size: 14px;
+        line-height: 1.6;
+      }
+      td,
+      th {
+        text-align: left;
+        padding: 16px 14px;
+        border-bottom: 1px solid var(--line);
+        vertical-align: top;
+      }
+      th {
+        position: sticky;
+        top: 0;
+        background: var(--paper);
+        font:
+          500 18px "Cormorant Garamond",
+          serif;
+      }
+      details {
+        max-width: 920px;
+        margin: auto;
+        border-bottom: 1px solid var(--line);
+      }
+      summary {
+        display: flex;
+        justify-content: space-between;
+        cursor: pointer;
+        font-size: 32px;
+        padding: 18px 0;
+        list-style: none;
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+      summary:after {
+        content: "+";
+        color: var(--gold);
+      }
+      details[open] summary:after {
+        content: "\2212";
+      }
+      .names {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 24px;
+        padding: 12px 0 36px;
+      }
+      .names figure {
+        width: auto;
+        text-align: left;
+      }
+      .names figcaption {
+        padding: 0;
+      }
+      #contact {
+        text-align: center;
+        border: 0;
+        font-size: 18px;
+      }
+      #contact a {
+        color: #7d6433;
+        border-bottom: 1px solid var(--gold);
+      }
+      footer {
+        background: var(--navy);
+        color: #d9d4c7;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 16px 36px;
+        padding: 56px 24px;
+        font-size: 14px;
+      }
+      @media (max-width: 600px) {
+        section {
+          padding: 80px 22px;
+        }
+        .grid {
+          gap: 36px 16px;
+        }
+        .grid figure {
+          width: calc(50% - 8px);
+        }
+        .photos figure {
+          width: 100%;
+          min-width: 0;
+        }
+        .names {
+          grid-template-columns: 1fr 1fr;
+        }
+        .names figure {
+          width: auto;
+        }
+        nav {
+          gap: 6px 20px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition: none !important;
+        }
+        html {
+          scroll-behavior: auto;
+        }
+        .orbits animateMotion {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="hero">
+      <nav>
+        <a href="#about">About</a><a href="#reads">Reads</a
+        ><a href="#achievements">Achievements</a><a href="#members">Members</a
+        ><a href="#alumni">Alumni</a><a href="#faculty">Faculty</a
+        ><a href="#contact">Contact</a>
+      </nav>
+      <svg class="orbits" viewBox="0 0 1000 600" aria-hidden="true">
+        <ellipse cx="500" cy="300" rx="490" ry="190" />
+        <ellipse cx="500" cy="300" rx="390" ry="135" />
+        <ellipse cx="500" cy="300" rx="480" ry="280" stroke-dasharray="1 7" />
+        <circle r="4" fill="#e8d5a6">
+          <animateMotion
+            dur="60s"
+            repeatCount="indefinite"
+            path="M10 300a490 190 0 1 0 980 0a490 190 0 1 0-980 0"
+          />
+        </circle>
+      </svg>
+      <div class="core">
+        <small>Delhi Public School, R.K. Puram, since 2009</small>
+        <h1>Aeross</h1>
+        <p>The sky is not the limit.</p>
+        <a class="btn" href="https://celestecon.aeross.org/"
+          >Discover CelesteCon 2026</a
+        >
+      </div>
+    </div>
+    <section id="about">
+      <header><h2>About us</h2></header>
+      <div class="text">
+        <p>
+          Aeross is the aerospace society of Delhi Public School R.K. Puram,
+          which comprises a cohort of outer space and aviation aficionados. Our
+          fervent passion for science and engineering fuels our constant pursuit
+          of facing challenges head-on, preferring to build and create rather
+          than just observe. Since our inception in 2009, we have reached
+          numerous significant milestones, and to this day, our community
+          continues to thrive with over 30 members ranging from grades 6-12. As
+          an organization that prioritizes quality over quantity, our members
+          represent the finest 1% amongst all the school&#x27;s students. With
+          an unwavering commitment to progress and broaden our horizons, we
+          persistently strive towards surpassing limitations and expanding our
+          outreach. Our members possess a diverse range of skills encompassing
+          Computer-Aided Design (CAD), 3D modelling, programming, Computational
+          Fluid Dynamics (CFD), animation and video editing. We frequently
+          participate in national and international contests centred on
+          aeronautics, space architecture and other engineering disciplines, and
+          often emerge victorious. However, we do not limit ourselves to these
+          competitions. Over the past few years, Aeross has launched several
+          internal initiatives, such as our CubeSat program, Summer Courses, and
+          forthcoming High Altitude Balloon project. Aeross is proud of most of
+          its 100+ alumni, who have continued to excel at fields well beyond
+          their time at the club and the school. With individuals placed at a
+          plethora of institutions worldwide, Aeross has well-established links
+          within the current industry.
+        </p>
+      </div>
+      <div class="grid photos">
+        <figure>
+          <img
+            src="images/abme1.png"
+            alt="Hon’ble Vice-President Shri Venkaiah Naidu meeting"
+            loading="lazy"
+          />
+          <figcaption>
+            <b>Hon’ble Vice-President Shri Venkaiah Naidu meeting</b>
+          </figcaption>
+        </figure>
+        <figure>
+          <img
+            src="images/abme2.jpeg"
+            alt="ISSDC 2017-18 Winners"
+            loading="lazy"
+          />
+          <figcaption><b>ISSDC 2017-18 Winners</b></figcaption>
+        </figure>
+        <figure>
+          <img
+            src="images/abme3.jpeg"
+            alt="Pete Conrad Scholars 2018-19"
+            loading="lazy"
+          />
+          <figcaption><b>Pete Conrad Scholars 2018-19</b></figcaption>
+        </figure>
+        <figure>
+          <img
+            src="images/abme4.jpeg"
+            alt="Met PM Narendra Modi for taking his best wishes for ISSDC"
+            loading="lazy"
+          />
+          <figcaption>
+            <b>Met PM Narendra Modi for taking his best wishes for ISSDC</b>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="reads">
+      <header><h2>Reads</h2></header>
+      <ul>
+        <li>
+          <a
+            href="https://docs.google.com/document/d/1AhiHhwLzGEc_hiJWFLP0P0sdK9UDMPj-CDqiPYnkCsQ/edit?usp=sharing"
+            target="_blank"
+            rel="noopener"
+            ><b>Edit Mode</b><span>Ashvin Verma • June 2019</span></a
+          >
+        </li>
+        <li>
+          <a
+            href="https://docs.google.com/document/d/1ey4iYe7SLD0mll-BW0yX6Qy7ixHEUXsbSp_RE_BhWT8/edit?usp=sharing"
+            target="_blank"
+            rel="noopener"
+            ><b>Into Orbital Mechanics</b><span>Om Gupta • June 2019</span></a
+          >
+        </li>
+        <li>
+          <a
+            href="https://docs.google.com/document/d/1JoxRN3h0H1Pl-E63yDouGlOc8lG5vfTX1Xwqc8OgMhM/edit?usp=sharing"
+            target="_blank"
+            rel="noopener"
+            ><b>3D Course Prerequisite</b
+            ><span>Ashvin Verma • June 2019</span></a
+          >
+        </li>
+        <li>
+          <a
+            href="https://docs.google.com/document/d/1BJGaDmWnY_dTcv5_tfz7QmuN5mKtR8tBlLn_VGtvYZY/edit?usp=sharing"
+            target="_blank"
+            rel="noopener"
+            ><b>High Performance Engines</b
+            ><span>Vinamr Sachdeva • June 2019</span></a
+          >
+        </li>
+        <li>
+          <a
+            href="https://docs.google.com/document/d/1hU7XIpErLXVS-1_VNy4y5B6R5H2ohSIZCGdyxoJlldA/edit?usp=sharing"
+            target="_blank"
+            rel="noopener"
+            ><b>Building Efficient Engines</b
+            ><span>Om Gupta • June 2019</span></a
+          >
+        </li>
+        <li>
+          <a
+            href="https://docs.google.com/document/d/18Uh8ZWSNpDuHH2idQSQYpGRRHKQF1FU-dpXhgLI9dhs/edit?usp=sharing"
+            target="_blank"
+            rel="noopener"
+            ><b>Rockets and Propulsions</b><span>Om Gupta • June 2019</span></a
+          >
+        </li>
+        <li>
+          <a
+            href="https://docs.google.com/document/d/1G2YkQcIZxk8zGDQZDUrIEVIiFEv2ChOjOsu1b7t00xg/edit?usp=sharing"
+            target="_blank"
+            rel="noopener"
+            ><b>The Gas Turbine Engine</b><span>Om Gupta • June 2019</span></a
+          >
+        </li>
+        <li>
+          <a
+            href="https://docs.google.com/document/d/11HTsHM6LNJn5x5yGSiZKD9zjb59GF6wWB-RJJa8wIDQ/edit?usp=sharing"
+            target="_blank"
+            rel="noopener"
+            ><b>Stability and Control</b
+            ><span>Vinamr Sachdeva • June 2019</span></a
+          >
+        </li>
+        <li>
+          <a
+            href="https://docs.google.com/document/d/1A5sKVGlRh5t6NjlCSKbbBT6zaPB5mkcj5X7NeQpWP9Y/edit"
+            target="_blank"
+            rel="noopener"
+            ><b>Airfoils 101</b><span>Aadil Faisal Saiyed • April 2023</span></a
+          >
+        </li>
+      </ul>
+    </section>
+    <section id="achievements">
+      <header><h2>Achievements</h2></header>
+      <div class="scroll">
+        <table>
+          <tr>
+            <th>Competition</th>
+            <th>Award(s)</th>
+            <th>Year</th>
+            <th>Project Name</th>
+          </tr>
+          <tr>
+            <td>IEEE YESIST12 - Jr Einstein Challenge, IC</td>
+            <td>Preliminary 2nd, Finalists</td>
+            <td>2022</td>
+            <td>The MedJet by Indus-Luft Dynamics</td>
+          </tr>
+          <tr>
+            <td>International Science and Engineering Fair</td>
+            <td>2nd Prize</td>
+            <td>2022</td>
+            <td>Flikcer</td>
+          </tr>
+          <tr>
+            <td>Ames</td>
+            <td>Grade 10 Second Prize</td>
+            <td>2022</td>
+            <td>Swastika 141919</td>
+          </tr>
+          <tr>
+            <td>Ames</td>
+            <td>Grade 8 First Prize</td>
+            <td>2022</td>
+            <td>Mellontikos</td>
+          </tr>
+          <tr>
+            <td>Ames</td>
+            <td>Grade 12 First Prize</td>
+            <td>2022</td>
+            <td>Anchises</td>
+          </tr>
+          <tr>
+            <td>RWDC</td>
+            <td>2nd Nationals</td>
+            <td>2022</td>
+            <td>Asteria by Team Asteria Origin Dynamics Incorporation</td>
+          </tr>
+          <tr>
+            <td>RWDC</td>
+            <td>1st Internationals, 1st Nationals</td>
+            <td>2022</td>
+            <td>C-25 Sigma by Indus-Luft Dynamics</td>
+          </tr>
+          <tr>
+            <td>INSSDC</td>
+            <td>Qualifying Round Second Runners up, Runners up</td>
+            <td>2022</td>
+            <td>Team Aurora</td>
+          </tr>
+          <tr>
+            <td>ARSSDC</td>
+            <td>Qualifying Round Indian Semifinalists, Runners up</td>
+            <td>2022</td>
+            <td>Team Borealis</td>
+          </tr>
+          <tr>
+            <td>INSSDC</td>
+            <td>Preliminary Quarterfinalist, Runners up</td>
+            <td>2022</td>
+            <td>Team Aurora</td>
+          </tr>
+          <tr>
+            <td>INSSDC</td>
+            <td>Preliminary First Runner up, Winners</td>
+            <td>2022</td>
+            <td>Team Borealis</td>
+          </tr>
+          <tr>
+            <td>IRIS</td>
+            <td>Grand Prize winner</td>
+            <td>2022</td>
+            <td>Flikcer</td>
+          </tr>
+          <tr>
+            <td>MIT Academy of Engineering, EquilibriumATL Space Challenge</td>
+            <td>1st Prize</td>
+            <td>2022</td>
+            <td>Skyblazers</td>
+          </tr>
+          <tr>
+            <td>ATL Space Challenge</td>
+            <td>1st in category (Leverage space)</td>
+            <td>2021</td>
+            <td>Aura</td>
+          </tr>
+          <tr>
+            <td>ATL Space Challenge</td>
+            <td>1st in category (Leverage space)</td>
+            <td>2021</td>
+            <td>Aura</td>
+          </tr>
+          <tr>
+            <td>NASA Scientist For a Day</td>
+            <td>3rd Position</td>
+            <td>2021</td>
+            <td>Titania</td>
+          </tr>
+          <tr>
+            <td>Misc Aerovaccine Techfest IIT Bombay</td>
+            <td>Honourable Mention</td>
+            <td>2021</td>
+            <td>MediAir</td>
+          </tr>
+          <tr>
+            <td>RWDC</td>
+            <td>2nd intnational</td>
+            <td>2021</td>
+            <td>Astrodronics</td>
+          </tr>
+          <tr>
+            <td>RWDC</td>
+            <td>1st national</td>
+            <td>2021</td>
+            <td>Blazing Kryptonite</td>
+          </tr>
+          <tr>
+            <td>Ames</td>
+            <td>Honourable Mention</td>
+            <td>2021</td>
+            <td>Lumos</td>
+          </tr>
+          <tr>
+            <td>Ames</td>
+            <td>Honourable Mention</td>
+            <td>2021</td>
+            <td>Aevitas</td>
+          </tr>
+          <tr>
+            <td>Ames</td>
+            <td>1st Prize</td>
+            <td>2021</td>
+            <td>Esperer</td>
+          </tr>
+          <tr>
+            <td>MIT Academy of Engineering, Equilibrium</td>
+            <td>1st Prize</td>
+            <td>2021</td>
+            <td>Samaritan Aerospace Inc</td>
+          </tr>
+          <tr>
+            <td>IITB Techfest</td>
+            <td>Honourable Mention</td>
+            <td>2021</td>
+            <td>Aerovaccine, Mediair</td>
+          </tr>
+          <tr>
+            <td>University of Arizona&#x27;s Sustainable Planet Challenge</td>
+            <td>2nd Prize</td>
+            <td>2021</td>
+            <td>MediAir</td>
+          </tr>
+          <tr>
+            <td>NASA Scientist For A Day</td>
+            <td>2nd Prize</td>
+            <td>2020</td>
+            <td>Triton</td>
+          </tr>
+          <tr>
+            <td>
+              Embry-Riddle Aeronautical University Asia, Innovation Hangar
+            </td>
+            <td>Judges Choice Award</td>
+            <td>2020</td>
+            <td>MediAir</td>
+          </tr>
+          <tr>
+            <td>Technovity Supernova</td>
+            <td>1st Prize</td>
+            <td>2020</td>
+            <td>Space Mirrors</td>
+          </tr>
+          <tr>
+            <td>Technovity Supernova</td>
+            <td>3rd Prize (Senior Team)</td>
+            <td>2020</td>
+            <td>Project ODIN (Orbital Debris Immediate Neutralisation)</td>
+          </tr>
+          <tr>
+            <td>IRIS</td>
+            <td>Finalist</td>
+            <td>2020</td>
+            <td>Adaptive Normalization for Deep Learning Architectures</td>
+          </tr>
+          <tr>
+            <td>RWDC</td>
+            <td>National Runners-Up</td>
+            <td>2020</td>
+            <td>Falcon</td>
+          </tr>
+          <tr>
+            <td>RWDC</td>
+            <td>International Champion</td>
+            <td>2020</td>
+            <td>Drone-Acharya</td>
+          </tr>
+          <tr>
+            <td>Ames</td>
+            <td>Honourable Mention</td>
+            <td>2020</td>
+            <td>Anávo</td>
+          </tr>
+          <tr>
+            <td>Ames</td>
+            <td>1st Prize</td>
+            <td>2020</td>
+            <td>QuarkSpace</td>
+          </tr>
+          <tr>
+            <td>Conrad Challenge</td>
+            <td>Power Pitch Award</td>
+            <td>2019</td>
+            <td>Nemaci by Aarogya Solutions</td>
+          </tr>
+          <tr>
+            <td>Epilson</td>
+            <td>1st Prize</td>
+            <td>2019</td>
+            <td>Avit</td>
+          </tr>
+          <tr>
+            <td>Conrad Challenge</td>
+            <td>
+              &quot;Pete Conrad Scholars NASA Goddard Space Flight Center
+              Technology Award&quot;
+            </td>
+            <td>2019</td>
+            <td>Enthuse by EnerX Systems</td>
+          </tr>
+          <tr>
+            <td>ISSDC</td>
+            <td>Invited Team, Runners Up</td>
+            <td>2019</td>
+            <td>Red Origin</td>
+          </tr>
+          <tr>
+            <td>ISSDC</td>
+            <td>Qualifying Finalist, Runners Up</td>
+            <td>2019</td>
+            <td>SpaceY</td>
+          </tr>
+          <tr>
+            <td>ARSSDC</td>
+            <td>Preliminary 1st Runner-Up, Winners</td>
+            <td>2019</td>
+            <td>SpaceY</td>
+          </tr>
+          <tr>
+            <td>INSSDC</td>
+            <td>Preliminary Quarterfinalist, Runners Up</td>
+            <td>2018</td>
+            <td>SpaceY</td>
+          </tr>
+          <tr>
+            <td>INSSDC</td>
+            <td>Preliminary Quarterfinalist, Runners Up</td>
+            <td>2018</td>
+            <td>Red Origin</td>
+          </tr>
+          <tr>
+            <td>ARSSDC</td>
+            <td>Preliminary 1st Runner-Up, Winners</td>
+            <td>2018</td>
+            <td>Oberth</td>
+          </tr>
+          <tr>
+            <td>ARSSDC</td>
+            <td>Preliminary Semifinalist, Runner-Up</td>
+            <td>2018</td>
+            <td>Coriolis</td>
+          </tr>
+          <tr>
+            <td>INSSDC</td>
+            <td>Preliminary Quarterfinalist, Runner-Up</td>
+            <td>2018</td>
+            <td>Oberth</td>
+          </tr>
+          <tr>
+            <td>INSSDC</td>
+            <td>Preliminary Quarterfinalist, Runner-Up</td>
+            <td>2018</td>
+            <td>Coriolis</td>
+          </tr>
+          <tr>
+            <td>Conrad Challenge</td>
+            <td>Finalist</td>
+            <td>2018</td>
+            <td>Ares by Asteria (Aerospace &amp; Aviation)</td>
+          </tr>
+          <tr>
+            <td>Conrad Challenge</td>
+            <td>Finalist</td>
+            <td>2018</td>
+            <td>Aironoy by EnerX</td>
+          </tr>
+          <tr>
+            <td>Conrad Challeng</td>
+            <td>Finalist</td>
+            <td>2018</td>
+            <td>Innovation Tower by NOVA</td>
+          </tr>
+          <tr>
+            <td>NASA Ames</td>
+            <td>Grade 11, Honorable Mention</td>
+            <td>2018</td>
+            <td>Paionia</td>
+          </tr>
+          <tr>
+            <td>NASA Ames</td>
+            <td>1st Prize</td>
+            <td>2018</td>
+            <td>Paramount</td>
+          </tr>
+          <tr>
+            <td>NASA Ames</td>
+            <td>Grade 8, 1st Prize, Large Team</td>
+            <td>2018</td>
+            <td>Anáptyxi</td>
+          </tr>
+          <tr>
+            <td>NASA Ames</td>
+            <td>Grade 11, 1st Prize, Large Team</td>
+            <td>2018</td>
+            <td>PSS</td>
+          </tr>
+          <tr>
+            <td>Space Apps Challenge</td>
+            <td>Runner-Up (Delhi) and Global Nominee</td>
+            <td>2017</td>
+            <td>Plavana by Team Chutney</td>
+          </tr>
+          <tr>
+            <td>Conrad Challenge</td>
+            <td>Finalist</td>
+            <td>2017</td>
+            <td>Lunex by Taabir</td>
+          </tr>
+          <tr>
+            <td>Conrad Challenge</td>
+            <td>Finalist</td>
+            <td>2017</td>
+            <td>INTEGERx42 by Impractical Engineers</td>
+          </tr>
+          <tr>
+            <td>Conrad Challenge</td>
+            <td>Finalist</td>
+            <td>2017</td>
+            <td>Panacea by Sirona</td>
+          </tr>
+          <tr>
+            <td>NASA Ames</td>
+            <td>Honorable Mention</td>
+            <td>2017</td>
+            <td>Aelonah</td>
+          </tr>
+          <tr>
+            <td>NASA Ames</td>
+            <td>3rd Prize</td>
+            <td>2017</td>
+            <td>Asima</td>
+          </tr>
+          <tr>
+            <td>NASA Ames</td>
+            <td>3rd Prize</td>
+            <td>2017</td>
+            <td>Project Taabir</td>
+          </tr>
+          <tr>
+            <td>NASA Ames</td>
+            <td>3rd Prize</td>
+            <td>2017</td>
+            <td>Analysis of Space Cooperation Dynamics</td>
+          </tr>
+          <tr>
+            <td>NASA Ames</td>
+            <td>3rd Prize</td>
+            <td>2017</td>
+            <td>Initium Novum</td>
+          </tr>
+          <tr>
+            <td>NASA Ames</td>
+            <td>1st Prize</td>
+            <td>2017</td>
+            <td>Avanoa</td>
+          </tr>
+          <tr>
+            <td>ARSSDC</td>
+            <td>Preliminary Semifinalist, Runner-Up</td>
+            <td>2017</td>
+            <td>Prelim: Aynah Final: Anconioh by Alexiares</td>
+          </tr>
+          <tr>
+            <td>NASA Ames</td>
+            <td>Grand Prize</td>
+            <td>2017</td>
+            <td>Anastasi</td>
+          </tr>
+          <tr>
+            <td>ARSSDC</td>
+            <td>Preliminary Semifinalist, Runner-Up</td>
+            <td>2017</td>
+            <td>Prelim: Aynah Final: Anconioh by Astra</td>
+          </tr>
+          <tr>
+            <td>NASA Ames</td>
+            <td>2nd Place</td>
+            <td>2016</td>
+            <td>Novigo (9th Small)</td>
+          </tr>
+          <tr>
+            <td>Conrad Challenge</td>
+            <td>Power Pitch Finalist, Summit Diplomat</td>
+            <td>2016</td>
+            <td>Zephyros</td>
+          </tr>
+          <tr>
+            <td>Cassini Scientist for a Day Essay Contest</td>
+            <td>
+              National Winner (later all India prizes were rescinded, then not,
+              weird)
+            </td>
+            <td>2016</td>
+            <td>N/A</td>
+          </tr>
+          <tr>
+            <td>Odysseus Contest</td>
+            <td>
+              Qualified to Regional Finals, top rank in non-EU category (could
+              not attend finals)
+            </td>
+            <td>2016</td>
+            <td>Zephyros</td>
+          </tr>
+          <tr>
+            <td>ISSDC</td>
+            <td>Preliminary Finalist, Runners-Up</td>
+            <td>2016</td>
+            <td>Prelim: Cassandras Final: Bradburyom</td>
+          </tr>
+          <tr>
+            <td>NASA Ames</td>
+            <td>1st Place</td>
+            <td>2016</td>
+            <td>Corona (11th Large) by Aphadras</td>
+          </tr>
+          <tr>
+            <td>ARSSDC</td>
+            <td>Preliminary Semifinalist, Winners</td>
+            <td>2016</td>
+            <td>Prelim: Astoria Final: Cassandras by sum42</td>
+          </tr>
+          <tr>
+            <td>NASA Ames</td>
+            <td>1st Place</td>
+            <td>2015</td>
+            <td>Hephaestus (12th Small)</td>
+          </tr>
+          <tr>
+            <td>NASA Ames</td>
+            <td>
+              3rd Place (attended ISDC 15, presented, interactions w Buzz Aldrin
+              and Kip Thorne)
+            </td>
+            <td>2015</td>
+            <td>Valhalla (11th Large)</td>
+          </tr>
+          <tr>
+            <td>Conrad Challenge</td>
+            <td>
+              Pete Conrad Scholar (“Giant Leap to Mars”), Finalist (“Giant Leap
+              to Mars”, “Aerospace and Aviation”), Summit Diplomat
+            </td>
+            <td>2015</td>
+            <td>Asteroid Capture System by Albatross</td>
+          </tr>
+          <tr>
+            <td>ARSSDC</td>
+            <td>Preliminary Semifinalist, Runner-Up</td>
+            <td>2016</td>
+            <td>Prelim: Astoria Final: Cassandras by Aphadras</td>
+          </tr>
+          <tr>
+            <td>NASA Ames</td>
+            <td>Honourable Mention</td>
+            <td>2014</td>
+            <td>Abastat (11th Large)</td>
+          </tr>
+          <tr>
+            <td>ARSSDC</td>
+            <td>Preliminary Runner-Up, Runner-Up</td>
+            <td>2015</td>
+            <td>Prelim: Aresam Final: Benevectoras</td>
+          </tr>
+          <tr>
+            <td>ISSDC</td>
+            <td>Preliminary Invited (Resub), Runner-Up</td>
+            <td>2014</td>
+            <td>Prelim: Columbiat Final: Balderol</td>
+          </tr>
+          <tr>
+            <td>NASA Ames</td>
+            <td>2nd Place</td>
+            <td>2013</td>
+            <td>Indus (11th Small)</td>
+          </tr>
+          <tr>
+            <td>NASA Ames</td>
+            <td>
+              3rd Place (attended ISDC 13, showcased poster, interactions w Dr.
+              APJ Abdul Kalam)
+            </td>
+            <td>2013</td>
+            <td>Airavat (11th Large)</td>
+          </tr>
+          <tr>
+            <td>SHDC</td>
+            <td>1st Place</td>
+            <td>2013</td>
+            <td>Mars Habitat Design by AeroMars Contractors</td>
+          </tr>
+          <tr>
+            <td>ARSSDC</td>
+            <td>Preliminary Semifinalist, Runner-Up</td>
+            <td>2014</td>
+            <td>Prelim: Columbiat Final: Atlas</td>
+          </tr>
+          <tr>
+            <td>SHDC</td>
+            <td>1st Place</td>
+            <td>2013</td>
+            <td>Mars Habitat Design by AeroMars Contractors</td>
+          </tr>
+          <tr>
+            <td>ARSSDC</td>
+            <td>Prelim: Bellevistat Final: Arial</td>
+            <td>2013</td>
+            <td>Preliminary Semifinalist, Runner-Up</td>
+          </tr>
+          <tr>
+            <td>SHDC</td>
+            <td>4th Place</td>
+            <td>2012</td>
+            <td>Space Habitat-01 by The 42nd Frontier</td>
+          </tr>
+          <tr>
+            <td>ARSSDC</td>
+            <td>Preliminary Semifinalist, Runner-Up</td>
+            <td>2012</td>
+            <td>Prelim: Aynah Final: Anconioh</td>
+          </tr>
+          <tr>
+            <td>ARSSDC</td>
+            <td>Preliminary Semifinalist, Runner-Up</td>
+            <td>2011</td>
+            <td>Prelim: Astoria Final: Cassandras</td>
+          </tr>
+          <tr>
+            <td>NASA Ames</td>
+            <td>Honourable Mention</td>
+            <td>2010</td>
+            <td>Prelims: Aresam</td>
+          </tr>
+          <tr>
+            <td>ARSSDC</td>
+            <td>Preliminary Runner-Up, Runner-Up</td>
+            <td>2010</td>
+            <td>Prelim: Aresam Final: Benevectoras</td>
+          </tr>
+        </table>
+      </div>
+    </section>
+    <section id="members">
+      <header><h2>Members</h2></header>
+      <h3>Class XII</h3>
+      <div class="grid">
+        <figure>
+          <img
+            src="members/Aashna Verma, Class 10, Member.png"
+            alt="Aashna Verma"
+            loading="lazy"
+          />
+          <figcaption><b>Aashna Verma</b><span>President</span></figcaption>
+        </figure>
+        <figure>
+          <img src="members/Zonish.jpg" alt="Zonish Siddiqui" loading="lazy" />
+          <figcaption><b>Zonish Siddiqui</b><span>President</span></figcaption>
+        </figure>
+        <figure>
+          <img
+            src="members/Kahini Kashyap, Class 9, Member.png"
+            alt="Kahini Kashyap"
+            loading="lazy"
+          />
+          <figcaption>
+            <b>Kahini Kashyap</b><span>Honourary President</span>
+          </figcaption>
+        </figure>
+        <figure>
+          <img
+            src="members 25/XII- Shravya.jpg"
+            alt="Shravya Kumar"
+            loading="lazy"
+          />
+          <figcaption>
+            <b>Shravya Kumar</b><span>Senior Member</span>
+          </figcaption>
+        </figure>
+      </div>
+      <h3>Class XI</h3>
+      <div class="grid">
+        <figure>
+          <img src="members 25/XI- Anant.jpg" alt="Anant" loading="lazy" />
+          <figcaption><b>Anant</b><span>Senior Member</span></figcaption>
+        </figure>
+        <figure>
+          <img
+            src="members 25/XI- Ryaan.jpg"
+            alt="Ryaan Namit Jain"
+            loading="lazy"
+          />
+          <figcaption>
+            <b>Ryaan Namit Jain</b><span>Senior Member</span>
+          </figcaption>
+        </figure>
+        <figure>
+          <img
+            src="members/Manaal Azhar, Class 8, Junior Member.png"
+            alt="Manaal Azhar"
+            loading="lazy"
+          />
+          <figcaption><b>Manaal Azhar</b><span>Member</span></figcaption>
+        </figure>
+        <figure>
+          <img src="members/Blank.jpg" alt="Aamna Beg" loading="lazy" />
+          <figcaption><b>Aamna Beg</b><span>Member</span></figcaption>
+        </figure>
+        <figure>
+          <img src="members 25/XI- Manan.jpg" alt="Manan Lall" loading="lazy" />
+          <figcaption><b>Manan Lall</b><span>Ad-hoc</span></figcaption>
+        </figure>
+        <figure>
+          <img
+            src="members 25/XI- Tarushi.jpg"
+            alt="Tarushi Tomar"
+            loading="lazy"
+          />
+          <figcaption><b>Tarushi Tomar</b><span>Ad-Hoc</span></figcaption>
+        </figure>
+        <figure>
+          <img
+            src="members 25/XI- Sid.jpg"
+            alt="Siddhharth Srivastava"
+            loading="lazy"
+          />
+          <figcaption>
+            <b>Siddhharth Srivastava</b><span>Ad-Hoc</span>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="members/Blank.jpg" alt="Farzooque Hasan" loading="lazy" />
+          <figcaption><b>Farzooque Hasan</b><span>Ad-Hoc</span></figcaption>
+        </figure>
+      </div>
+      <h3>Class X</h3>
+      <div class="grid">
+        <figure>
+          <img src="members/Blank.jpg" alt="Kiara Kapoor" loading="lazy" />
+          <figcaption><b>Kiara Kapoor</b><span>Senior Member</span></figcaption>
+        </figure>
+        <figure>
+          <img src="members/Anya.jpeg" alt="Anya Garg" loading="lazy" />
+          <figcaption><b>Anya Garg</b><span>Member</span></figcaption>
+        </figure>
+        <figure>
+          <img
+            src="members 25/X- sakshi.jpg"
+            alt="Sakshi Sinha"
+            loading="lazy"
+          />
+          <figcaption><b>Sakshi Sinha</b><span>Member</span></figcaption>
+        </figure>
+        <figure>
+          <img src="members 25/X- Showaiz.jpg" alt="Showaiz" loading="lazy" />
+          <figcaption><b>Showaiz</b><span>Ad-Hoc</span></figcaption>
+        </figure>
+      </div>
+      <h3>Class VIII</h3>
+      <div class="grid">
+        <figure>
+          <img src="members 25/VIII- Pranav .jpg" alt="Pranav" loading="lazy" />
+          <figcaption><b>Pranav</b><span>Junior Member</span></figcaption>
+        </figure>
+        <figure>
+          <img
+            src="members 25/VIII- Simona.png"
+            alt="Simona Ghosh"
+            loading="lazy"
+          />
+          <figcaption><b>Simona Ghosh</b><span>Junior Member</span></figcaption>
+        </figure>
+      </div>
+      <h3>Class VII</h3>
+      <div class="grid">
+        <figure>
+          <img src="members 25/VII- ranveer.jpg" alt="Ranveer" loading="lazy" />
+          <figcaption><b>Ranveer</b><span>Junior Member</span></figcaption>
+        </figure>
+        <figure>
+          <img src="members 25/VII- Akshay.jpeg" alt="Akshay" loading="lazy" />
+          <figcaption><b>Akshay</b><span>Junior Member</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="alumni">
+      <header><h2>Alumni</h2></header>
+      <details open>
+        <summary>2024-25</summary>
+        <div class="grid names">
+          <figure>
+            <figcaption><b>Ameya Aneja</b><span>President</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Aryaa Dube</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+        </div>
+      </details>
+      <details>
+        <summary>2023-24</summary>
+        <div class="grid names">
+          <figure>
+            <figcaption><b>Amartya Bagchi</b><span>President</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Anish Narang</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Hriday Khanna</b><span>Honourary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Shaurya Gambhir</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Kaamyaa Negi</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Kushagara Goel</b><span>Member</span></figcaption>
+          </figure>
+        </div>
+      </details>
+      <details>
+        <summary>2022-23</summary>
+        <div class="grid names">
+          <figure>
+            <figcaption>
+              <b>Aadil F. Saiyed</b><span>President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Aaron Barthwal</b><span>President</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Swastik Agrawal</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Samriddhi Mishra</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Samannita Halder</b><span>Director</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Aryan Goel</b><span>Senior Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Siddharth Mishra</b><span>Senior Member</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Apurva Thakur</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Tanmay Arora</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Abhaya Trivedi</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Pradyun Rudra Patra</b><span>Member</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Harshita Bose</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Arnav Makkar</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Vanshika Shah</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Divyansh Nayan</b><span>Member</span></figcaption>
+          </figure>
+        </div>
+      </details>
+      <details>
+        <summary>2021-22</summary>
+        <div class="grid names">
+          <figure>
+            <figcaption>
+              <b>Siddhansh Narang</b><span>President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Ahaan Sinha</b><span>President</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Adarsh Kumar</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Ashay Srivastava</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Agrima Jain</b><span>Director</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Ashvin Verma</b><span>Honorary President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Rudraneel Sinha</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Vir Malhotra</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Aryaman Chandra</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Advitya Singhal</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Arnav Kapoor</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Neasha Mittal</b><span>Senior Member</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Pulkit Garg</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Pearl Dhingra</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Siddhanth Shetty</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Aditya Gupta</b><span>Member</span></figcaption>
+          </figure>
+        </div>
+      </details>
+      <details>
+        <summary>2020-21</summary>
+        <div class="grid names">
+          <figure>
+            <figcaption><b>Mihir Agarwal</b><span>President</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Saranyaa Kashyap</b><span>President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Aashman Rastogi</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Aryamun N. Das</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Ayushmaan R. Anand</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Natasha Arya</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Arnav Goel</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Priyanshi Ahuja</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Sidhharth Arya</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Kshitiz</b><span>Honorary Advisor</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Zohaib Ehtesham</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Alankar Dutta</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Rohit Sharma</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Akshit Kumar</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Aryan Gulati</b><span>Member</span></figcaption>
+          </figure>
+        </div>
+      </details>
+      <details>
+        <summary>2019-20</summary>
+        <div class="grid names">
+          <figure>
+            <figcaption>
+              <b>Vinamr L. Sachdeva</b><span>President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Kushagra Gupta</b><span>President</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Aaditya Kashyap</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Om Gupta</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Mehek Shah</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Sagnik Anupam</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Naman Dhingra</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Ananya Ashta</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Siddhant Parekh</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Nishkarsh Srivastava</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Shiv Sethi</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Karan Handa</b><span>Member</span></figcaption>
+          </figure>
+        </div>
+      </details>
+      <details>
+        <summary>2018-19</summary>
+        <div class="grid names">
+          <figure>
+            <figcaption><b>Anhad Singh</b><span>President</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Gunjan Anand</b><span>President</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Pradyut Kumar</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Aayush Mohanty</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Ankita Phulia</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Aditya Vikram Singh</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Akshat Pandey</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Ashma Pandya</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Aman Verma</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Arunim Gupta</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Aryaman Arora</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Avi Chandra</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Bhavya Khandelwal</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Dhruv Jain</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Isha Arora</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Ishita Yaduvanshi</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Paavani Gupta</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Rachita Batra</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Pradyut Kumar</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Raj Bakshi</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Shashwat Goel</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Shrijita Anand</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Tarun Patra</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Tarush Sharma</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Udit Malik</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Vaibhav Sharma</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Vishrut Malik</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Yash Khurana</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Aryaman Arora</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+        </div>
+      </details>
+      <details>
+        <summary>2017-18</summary>
+        <div class="grid names">
+          <figure>
+            <figcaption>
+              <b>Hersh Aditya Singh</b><span>President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Saksham Arora</b><span>President</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Aryan Gupta</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Himanshu Kumar Jain</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Chaitanya Peshin</b><span>Director</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Siddhanta Panda</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Srushti Dhoke</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Praveen Prem</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Swastika Sharma</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Baibhav Vatsa</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+        </div>
+      </details>
+      <details>
+        <summary>2016-17</summary>
+        <div class="grid names">
+          <figure>
+            <figcaption><b>Varun Arora</b><span>President</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Aditya Sengupta</b><span>President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Aaryaman Batra</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Rajwardhan Singh</b><span>Director</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Suryansh Garg</b><span>Secretary</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Aditya Soni</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Apekshita Alkesh</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Aman Sidhant</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Dev Shaurya Singhal</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Dibyadarshi Dash</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Pranshu Malik</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Shagun Goel</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Apoorva Kamdar</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Shreyas Kishore</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Tanmay Bansal</b><span>Honorary Advisor</span>
+            </figcaption>
+          </figure>
+        </div>
+      </details>
+      <details>
+        <summary>2015-16</summary>
+        <div class="grid names">
+          <figure>
+            <figcaption>
+              <b>Aakarsh Shekhar</b><span>President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Shraddha Anand</b><span>President</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Shikhar Arora</b><span>President</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Prerna Singh</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Malvika Goyal</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Ayushi Raj</b><span>Secretary</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Anvit Mangal</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Anumeha Mishra</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Vinayak Rastogi</b><span>Member</span></figcaption>
+          </figure>
+        </div>
+      </details>
+      <details>
+        <summary>2014-15</summary>
+        <div class="grid names">
+          <figure>
+            <figcaption><b>Tanish Pratap</b><span>President</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Tanay Vardhan</b><span>President</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Madhav Narayan</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Kushagra Samarth</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Sameer Khatwani</b><span>Secretary</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Avtans Kumar</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Shivani</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Pragya Bhattacharjee</b><span>Member</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Shubhangi Raju</b><span>Member</span></figcaption>
+          </figure>
+        </div>
+      </details>
+      <details>
+        <summary>2012-13</summary>
+        <div class="grid names">
+          <figure>
+            <figcaption><b>Mollika Basu</b><span>President</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Khushboo Jain</b><span>President</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Mayank Gulati</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Raghav Mantri</b><span>Secretary</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Ankit Pant</b><span>Secretary</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Rahul J Saxena</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Tavish Tejas</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Anubha Rana</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Pragya Singhal</b><span>Member</span></figcaption>
+          </figure>
+        </div>
+      </details>
+      <details>
+        <summary>2011-12</summary>
+        <div class="grid names">
+          <figure>
+            <figcaption>
+              <b>Arjun Khandelwal</b><span>President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Saarthak Jajoria</b><span>President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Vibhor Sehgal</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption>
+              <b>Ayushi Bhatnagar</b><span>Vice President</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Mighty Ray</b><span>Secretary</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Isha Singh</b><span>Secretary</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Hibu Akha</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Naqeeb Ul Islam</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Shivanand Mishra</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Kartik Gupta</b><span>Member</span></figcaption>
+          </figure>
+        </div>
+      </details>
+      <details>
+        <summary>2010-11</summary>
+        <div class="grid names">
+          <figure>
+            <figcaption><b>Sahil Mathur</b><span>President</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Dhruv Mathur</b><span>President</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Rohit Agarwal</b><span>Secretary</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Reet Kapur</b><span>Secretary</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Krishna Gambhir</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Shiven Jain</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Ishita Kadyan</b><span>Member</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Nitin Kapoor</b><span>Member</span></figcaption>
+          </figure>
+        </div>
+      </details>
+      <details>
+        <summary>2009-10</summary>
+        <div class="grid names">
+          <figure>
+            <figcaption><b>Aaron Mishra</b><span>Founder</span></figcaption>
+          </figure>
+          <figure>
+            <figcaption><b>Lance Advins</b><span>Founder</span></figcaption>
+          </figure>
+        </div>
+      </details>
+    </section>
+    <section id="faculty">
+      <header><h2>Faculty</h2></header>
+      <div class="grid">
+        <figure>
+          <img
+            src="members 25/Principal.png"
+            alt="Mr. Anil Kumar"
+            loading="lazy"
+          />
+          <figcaption><b>Mr. Anil Kumar</b><span>Principal</span></figcaption>
+        </figure>
+        <figure>
+          <img
+            src="members 25/Vibha Mam.jpg"
+            alt="Mrs. Vibha Arora"
+            loading="lazy"
+          />
+          <figcaption>
+            <b>Mrs. Vibha Arora</b><span>Teacher Incharge</span>
+          </figcaption>
+        </figure>
+        <figure>
+          <img
+            src="members 25/Sanchit Sir.jpeg"
+            alt="Mr. Sanchit Chauhan"
+            loading="lazy"
+          />
+          <figcaption>
+            <b>Mr. Sanchit Chauhan</b><span>Teacher Incharge</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="contact">
+      <header><h2>Contact</h2></header>
+      <p>
+        Drop us a mail at
+        <a href="mailto:aeross@dpsrkp.net">aeross@dpsrkp.net</a>
+      </p>
+      <p>
+        Delhi Public School R.K. Puram, Sector 12, R.K. Puram, New Delhi 110022
+      </p>
+    </section>
+    <footer>
+      <a
+        href="https://www.facebook.com/aerossdpsrkp/"
+        target="_blank"
+        rel="noopener"
+        >Facebook</a
+      ><a
+        href="https://www.instagram.com/aerospace_society/"
+        target="_blank"
+        rel="noopener"
+        >Instagram</a
+      ><a
+        href="https://www.youtube.com/channel/UC7R-K_5I7W5RFnchzUX2vcw"
+        target="_blank"
+        rel="noopener"
+        >Youtube</a
+      ><a
+        href="https://www.linkedin.com/company/aeross-aerospace-society"
+        target="_blank"
+        rel="noopener"
+        >Linkedin</a
+      ><span class="mono">© Made by Aeross</span>
+    </footer>
+  </body>
+</html>
