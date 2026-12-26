@@ -253,10 +253,10 @@
         for (const m of items) grid.append(buildCard(m));
         target.append(grid);
       };
-      if (/^Class\s+(XII|12)$/i.test(yearLabel) && list.length > 3) {
+      if (/^Class\s+(XII|12)$/i.test(yearLabel) && list.length > 4) {
         const splitWrap = el("div", "cohort-split");
-        appendGrid(list.slice(0, 3), "grid grid-3", splitWrap);
-        appendGrid(list.slice(3, 6), "grid grid-3", splitWrap);
+        appendGrid(list.slice(0, 4), "grid grid-4", splitWrap);
+        appendGrid(list.slice(4, 6), "grid grid-2", splitWrap);
         appendGrid(list.slice(6), "grid", splitWrap);
         cohort.append(splitWrap);
       } else {

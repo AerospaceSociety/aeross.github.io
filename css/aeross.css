@@ -800,7 +800,8 @@ figcaption span { display: block; margin-top: 3px; font-size: 13px; color: var(-
 .cohort + .cohort { margin-top: 68px; }
 .cohort-split .grid + .grid { margin-top: 48px; }
 .cohort .grid + .grid { margin-top: 48px; }
-.grid-3 { max-width: 760px; margin-inline: auto; }
+.grid-4 { max-width: 1000px; margin-inline: auto; }
+.grid-2 { max-width: 520px; margin-inline: auto; }
 .faculty-grid figure { width: 196px; }
 
 /* Reads */
@@ -1139,7 +1140,7 @@ html[data-theme="dark"] footer { border-top-color: rgba(232, 213, 166, 0.14); }
   .banner-sub { font-size: 14.5px; }
   .text { margin-bottom: 48px; font-size: 15.5px; }
   .grid { gap: 32px 14px; }
-  .grid-3 { max-width: none; }
+  .grid-4, .grid-2 { max-width: none; }
   /* Collapse Class XII's desktop 3+3+3 wrapper into one continuous 2-col grid on mobile */
   .cohort-split {
     display: grid;
