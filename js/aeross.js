@@ -5,7 +5,7 @@
   // 1. If DATA_API_URL is set (your deployed google-apps-script/Code.gs Web App URL), it fetches { team, alumni, achievements, learn }.
   // 2. Otherwise, it fetches the active page's tab directly from SHEET_ID via Google Sheets' public JSON feed.
   // 3. Always falls back cleanly to window.aerossData (js/data.js) if offline or opened via file://.
-  const DATA_API_URL = "https://script.google.com/macros/s/AKfycbze7BFZlYN5vAUWfERKOetSop0yIIyV7m07m9BSw5MdnPgqzFP5veXpD4vMzYHq6etD/exec";
+  const DATA_API_URL = "https://script.google.com/macros/s/AKfycbxxTQVji5cH2ni_FUROD1yMcu7Y95ebJlql43OazJuQW6RyXMNJqFh2UepdBDaifRBh/exec";
   const SHEET_ID = "1hfjHmQ4u2HCCCrgNghDziwo1vYY92K-80DSQFHHOjnY";
   const SOCIAL_KEYS = ["linkedin", "instagram", "github", "email", "discord", "spotify", "pinterest", "bereal"];
 
@@ -76,16 +76,32 @@
     });
   }
 
-  // Mobile menu
+  // Mobile menu (backdrop, Escape close, outside click, resize close)
   if (navBurger && navWrap) {
-    navBurger.addEventListener("click", () => {
-      const open = navWrap.classList.toggle("open");
+    const backdrop = document.createElement("div");
+    backdrop.className = "nav-backdrop";
+    backdrop.setAttribute("aria-hidden", "true");
+    document.body.append(backdrop);
+    const setMenu = (open) => {
+      navWrap.classList.toggle("open", open);
+      backdrop.classList.toggle("open", open);
       navBurger.setAttribute("aria-expanded", String(open));
+    };
+    navBurger.addEventListener("click", (e) => {
+      e.stopPropagation();
+      setMenu(!navWrap.classList.contains("open"));
     });
-    navLinks.forEach((a) => a.addEventListener("click", () => {
-      navWrap.classList.remove("open");
-      navBurger.setAttribute("aria-expanded", "false");
-    }));
+    backdrop.addEventListener("click", () => setMenu(false));
+    navLinks.forEach((a) => a.addEventListener("click", () => setMenu(false)));
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && navWrap.classList.contains("open")) {
+        setMenu(false);
+        navBurger.focus();
+      }
+    });
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 960 && navWrap.classList.contains("open")) setMenu(false);
+    });
   }
 
   // ---------------- Data Renderers (window.aerossData + future Sheets API) ----------------
@@ -231,16 +247,18 @@
         fig.append(cap);
         return fig;
       };
-      const appendGrid = (items, cls = "grid") => {
+      const appendGrid = (items, cls = "grid", target = cohort) => {
         if (!items.length) return;
         const grid = el("div", cls);
         for (const m of items) grid.append(buildCard(m));
-        cohort.append(grid);
+        target.append(grid);
       };
       if (/^Class\s+(XII|12)$/i.test(yearLabel) && list.length > 3) {
-        appendGrid(list.slice(0, 3), "grid grid-3");
-        appendGrid(list.slice(3, 6), "grid grid-3");
-        appendGrid(list.slice(6), "grid");
+        const splitWrap = el("div", "cohort-split");
+        appendGrid(list.slice(0, 3), "grid grid-3", splitWrap);
+        appendGrid(list.slice(3, 6), "grid grid-3", splitWrap);
+        appendGrid(list.slice(6), "grid", splitWrap);
+        cohort.append(splitWrap);
       } else {
         appendGrid(list, "grid");
       }
@@ -354,11 +372,13 @@
       const yr = String(r.year || "").trim();
       const tr = el("tr");
       tr.dataset.year = yr;
+      const projTd = el("td", "", String(r.project || "").trim());
+      projTd.setAttribute("data-label", "Project");
       tr.append(
         el("td", "", String(r.competition || "").trim()),
         el("td", "", String(r.award || "").trim()),
         el("td", "yr", yr),
-        el("td", "", String(r.project || "").trim())
+        projTd
       );
       rowFrag.append(tr);
       return tr;
@@ -493,8 +513,9 @@
   const rand = (min, max) => Math.random() * (max - min) + min;
 
   const seedScene = () => {
-    const density = isCompact ? 6200 : 7800;
-    const starCount = Math.min(isCompact ? 90 : 180, Math.max(42, Math.round((w * h) / density)));
+    const isSmall = w < 600;
+    const density = isCompact ? 6200 : (isSmall ? 9600 : 7800);
+    const starCount = Math.min(isCompact ? 72 : (isSmall ? 95 : 180), Math.max(36, Math.round((w * h) / density)));
     const tints = ["#ffffff", "#f6ebd0", "#dce8ff", "#fff4dc"];
     stars = Array.from({ length: starCount }, () => ({
       x: Math.random() * w,
@@ -507,8 +528,8 @@
     }));
 
     const flakeCount = isCompact
-      ? Math.min(28, Math.max(12, Math.round(w / 46)))
-      : Math.min(72, Math.max(30, Math.round(w / 22)));
+      ? Math.min(24, Math.max(10, Math.round(w / 46)))
+      : Math.min(isSmall ? 30 : 72, Math.max(18, Math.round(w / 22)));
     flakes = Array.from({ length: flakeCount }, () => ({
       x: Math.random() * w,
       y: Math.random() * h,
