@@ -37,26 +37,39 @@ window.aerossData = {
         {
             year: "Class IX",
             members: [
-                { name: "Anya Garg", role: "MEMBER", image: "members 25/IX-Anya.jpg", socials: { instagram: "https://www.instagram.com/anya_enfleur", email: "mailto:anya.toshiba@gmail.com" } },
+                { name: "Pranav Prabha", role: "MEMBER", image: "members 25/VIII- Pranav .jpg", socials: { instagram: "https://www.instagram.com/meli.noe4603", email: "mailto:pranavprabha483@gmail.com" } },
+                { name: "Simona Ghosh", role: "MEMBER", image: "members 25/VIII- Simona.png", socials: { linkedin: "", instagram: "", email: "" } },
+                { name: "Aarna Kumar", role: "Ad-hoc", image: "members 25/VIII- AARNA KUMAR .jpg", socials: { linkedin: "", instagram: "", email: "" } },
+                { name: "Kiyah Sirohi", role: "Ad-hoc", image: "", socials: { linkedin: "", instagram: "", email: "" } },
+                { name: "Krishika Jayara", role: "Ad-hoc", image: "", socials: { linkedin: "", instagram: "", email: "" } }
             ]
         },
         {
             year: "Class VIII",
             members: [
-                { name: "Pranav Prabha", role: "JUNIOR MEMBER", image: "members 25/VIII- Pranav .jpg", socials: { instagram: "https://www.instagram.com/meli.noe4603", email: "mailto:pranavprabha483@gmail.com" } },
-                { name: "Simona Ghosh", role: "JUNIOR MEMBER", image: "members 25/VIII- Simona.png", socials: { linkedin: "", instagram: "", email: "" } }
+                { name: "Ranveer Kalra", role: "JUNIOR MEMBER", image: "members 25/VII- ranveer.jpg", socials: { email: "mailto:ranveerkalra516@gmail.com", spotify: "https://open.spotify.com/user/31wfk7a3r4ziwidwckk3e3zb7vgm" } },
+                { name: "N Akshay Kumar", role: "JUNIOR MEMBER", image: "members 25/VII- Akshay.jpeg", socials: { linkedin: "", instagram: "", email: "" } },
+                { name: "Chayanit Sethi", role: "Ad-hoc", image: "", socials: { linkedin: "", instagram: "", email: "" } },
+                { name: "Rishi Venkatraman", role: "Ad-hoc", image: "", socials: { linkedin: "", instagram: "", email: "" } }
             ]
         },
         {
-            year: "Class VII",
+            year: "Class VI",
             members: [
-                { name: "Ranveer Kalra", role: "JUNIOR MEMBER", image: "members 25/VII- ranveer.jpg", socials: { email: "mailto:ranveerkalra516@gmail.com", spotify: "https://open.spotify.com/user/31wfk7a3r4ziwidwckk3e3zb7vgm" } },
-                { name: "N Akshay Kumar", role: "JUNIOR MEMBER", image: "members 25/VII- Akshay.jpeg", socials: { linkedin: "", instagram: "", email: "" } }
+                { name: "Jainash Bharadwaj", role: "Ad-hoc", image: "", socials: { linkedin: "", instagram: "", email: "" } }
             ]
         }
-        //Aarna, Arivan, Ayaan, Govind, Kiyah, Shweta
     ],
     alumni: [
+        {
+            year: "2025-26",
+            members: [
+                { name: "Aashna Verma", role: "PRESIDENT" },
+                { name: "Zonish Siddiqui", role: "PRESIDENT" },
+                { name: "Kahini Kashyap", role: "HONOURARY PRESIDENT" },
+                { name: "Shravya Kumar", role: "MEMBER" }
+            ]
+        },
         {
             year: "2024-25",
             members: [
