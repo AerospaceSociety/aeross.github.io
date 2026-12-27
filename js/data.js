@@ -3,15 +3,15 @@ window.aerossData = {
         {
             year: "Class XII",
             members: [
-                { name: "Tarushi Tomar", role: "PRESIDENT", image: "members 25/XI-Tarushi.jpg", socials: { email: "mailto:tarushitomar0910@gmail.com", spotify: "https://open.spotify.com/user/314ipmyt62uzmajordk4fg3pwrmi", pinterest: "https://www.pinterest.com/t4rushi/", bereal: "https://bere.al/t4rushiiiiii" } },
-                { name: "Siddhharth Srivastava", role: "PRESIDENT", image: "members 25/XI- Sid.jpg", socials: { instagram: "https://www.instagram.com/do_i._.care", email: "mailto:siddharth2539@gmail.com", spotify: "https://open.spotify.com/user/cfcfh4aukeny6nrgjnvdl7nu0?si=Y90W8fZtR-yacn1kFN4xRA", github: "https://github.com/upbeat25yt" } },
-                { name: "Anant Jha", role: "VICE-PRESIDENT", image: "members 25/XI- Anant.jpg", socials: { email: "mailto:anant282009@gmail.com", discord: "https://www.discordapp.com/users/anant._." } },
+                { name: "Farzooque Hasan", role: "CHANCELLOR", image: "members 25/XI-Farzooque.jpg", socials: { github: "https://github.com/FarzooqueHasan", email: "mailto:farzooquehasan@gmail.com" } },
+                { name: "Tarushi Tomar", role: "PRESIDENT", image: "members 25/XII-Tarushi.jpeg", socials: { instagram: "https://www.instagram.com/t4rushi.unrendered/", spotify: "https://open.spotify.com/user/314ipmyt62uzmajordk4fg3pwrmi", pinterest: "https://www.pinterest.com/t4rushi/", bereal: "https://bere.al/t4rushiiiiii" } },
+                { name: "Siddhharth Srivastava", role: "PRESIDENT", image: "members 25/XII-Sid.jpeg", socials: { instagram: "https://www.instagram.com/do_i._.care", email: "mailto:siddharth2539@gmail.com", spotify: "https://open.spotify.com/user/cfcfh4aukeny6nrgjnvdl7nu0?si=Y90W8fZtR-yacn1kFN4xRA", github: "https://github.com/upbeat25yt" } },
+                { name: "Anant Jha", role: "VICE-PRESIDENT", image: "members 25/XII-Anant.webp", socials: { email: "mailto:anant282009@gmail.com", discord: "https://www.discordapp.com/users/anant._." } },
                 { name: "Ryaan Namit Jain", role: "VICE-PRESIDENT", image: "members 25/XI- Ryaan.jpg", socials: { linkedin: "", instagram: "https://www.instagram.com/ryaannamitjain_/", email: "mailto:ryaannamitjain@gmail.com" } },
                 { name: "Aarav Anand", role: "HONORARY PRESIDENT", image: "members/Blank.jpg", socials: { linkedin: "https://www.linkedin.com/in/aarav-anand-b24b36358", instagram: "https://www.instagram.com/aaravanandd", email: "mailto:aaravanand0301@gmail.com" } },
-                { name: "Farzooque Hasan", role: "CHANCELLOR", image: "members 25/XI-Farzooque.jpg", socials: { github: "https://github.com/FarzooqueHasan", email: "mailto:farzooquehasan@gmail.com" } },
+                { name: "Hemavaya Gautam", role: "MEMBER", image: "", socials: { linkedin: "", instagram: "", email: "" } },
                 { name: "Alekhit Singh", role: "MEMBER", image: "", socials: { linkedin: "", instagram: "", email: "" } },
-                { name: "Atharv", role: "MEMBER", image: "", socials: { linkedin: "", instagram: "", email: "" } },
-                { name: "Hemavaya Gautam", role: "MEMBER", image: "", socials: { linkedin: "", instagram: "", email: "" } }
+                { name: "Atharv", role: "MEMBER", image: "", socials: { linkedin: "", instagram: "", email: "" } }
             ]
         },
         {
@@ -23,15 +23,16 @@ window.aerossData = {
                 { name: "Ayaan Bhakar", role: "MEMBER", image: "", socials: { linkedin: "", instagram: "", email: "" } },
                 { name: "Showaiz Noor Ahmad", role: "MEMBER", image: "members 25/X- Showaiz.jpg", socials: { linkedin: "", instagram: "", email: "" } },
                 { name: "Anurag Sharma", role: "MEMBER", image: "members 25/X- Anurag.jpeg", socials: { linkedin: "", instagram: "https://www.instagram.com/uhnurag", email: "mailto:anuragbn7@gmail.com" } },
-                { name: "Angelina Sharma", role: "Ad-hoc", image: "", socials: { linkedin: "", instagram: "", email: "" } },
-                { name: "Shrisha Tripathy", role: "Ad-hoc", image: "", socials: { linkedin: "", instagram: "", email: "" } }
+                { name: "Angelina Sharma", role: "MEMBER", image: "", socials: { linkedin: "", instagram: "", email: "" } },
+                { name: "Shrisha Tripathy", role: "MEMBER", image: "", socials: { linkedin: "", instagram: "", email: "" } }
             ]
         },
         {
             year: "Class X",
             members: [
-                { name: "Anya Garg", role: "MEMBER", image: "members 25/IX-Anya.jpg", socials: { instagram: "https://www.instagram.com/anya_enfleur", email: "mailto:anya.toshiba@gmail.com" } },
-                { name: "Aniket Agarwal", role: "Ad-hoc", image: "", socials: { linkedin: "", instagram: "", email: "" } }
+                { name: "Aniket Agarwal", role: "SENIOR MEMBER", image: "", socials: { linkedin: "", instagram: "", email: "" } },
+                { name: "Eeshitv Bhatnagar", role: "MEMBER", image: "", socials: { linkedin: "", instagram: "", email: "" } },
+                { name: "Anya Garg", role: "MEMBER", image: "members 25/IX-Anya.jpg", socials: { instagram: "https://www.instagram.com/anya_enfleur", email: "mailto:anya.toshiba@gmail.com" } }
             ]
         },
         {
@@ -39,9 +40,9 @@ window.aerossData = {
             members: [
                 { name: "Pranav Prabha", role: "MEMBER", image: "members 25/VIII- Pranav .jpg", socials: { instagram: "https://www.instagram.com/meli.noe4603", email: "mailto:pranavprabha483@gmail.com" } },
                 { name: "Simona Ghosh", role: "MEMBER", image: "members 25/VIII- Simona.png", socials: { linkedin: "", instagram: "", email: "" } },
-                { name: "Aarna Kumar", role: "Ad-hoc", image: "members 25/VIII- AARNA KUMAR .jpg", socials: { linkedin: "", instagram: "", email: "" } },
-                { name: "Kiyah Sirohi", role: "Ad-hoc", image: "", socials: { linkedin: "", instagram: "", email: "" } },
-                { name: "Krishika Jayara", role: "Ad-hoc", image: "", socials: { linkedin: "", instagram: "", email: "" } }
+                { name: "Krishika Jayara", role: "MEMBER", image: "", socials: { linkedin: "", instagram: "", email: "" } },
+                { name: "Aarna Kumar", role: "AD-HOC", image: "members 25/VIII- AARNA KUMAR .jpg", socials: { linkedin: "", instagram: "", email: "" } },
+                { name: "Kiyah Sirohi", role: "AD-HOC", image: "", socials: { linkedin: "", instagram: "", email: "" } }
             ]
         },
         {
@@ -49,14 +50,13 @@ window.aerossData = {
             members: [
                 { name: "Ranveer Kalra", role: "JUNIOR MEMBER", image: "members 25/VII- ranveer.jpg", socials: { email: "mailto:ranveerkalra516@gmail.com", spotify: "https://open.spotify.com/user/31wfk7a3r4ziwidwckk3e3zb7vgm" } },
                 { name: "N Akshay Kumar", role: "JUNIOR MEMBER", image: "members 25/VII- Akshay.jpeg", socials: { linkedin: "", instagram: "", email: "" } },
-                { name: "Chayanit Sethi", role: "Ad-hoc", image: "", socials: { linkedin: "", instagram: "", email: "" } },
-                { name: "Rishi Venkatraman", role: "Ad-hoc", image: "", socials: { linkedin: "", instagram: "", email: "" } }
+                { name: "Chayanit Sethi", role: "JUNIOR MEMBER", image: "", socials: { linkedin: "", instagram: "", email: "" } }
             ]
         },
         {
             year: "Class VI",
             members: [
-                { name: "Jainash Bharadwaj", role: "Ad-hoc", image: "", socials: { linkedin: "", instagram: "", email: "" } }
+                { name: "Jainash Bharadwaj", role: "JUNIOR MEMBER", image: "", socials: { linkedin: "", instagram: "", email: "" } }
             ]
         }
     ],
@@ -314,6 +314,12 @@ window.aerossData = {
         }
     ],
     achievements: [
+        { competition: "NSS", award: "International 2nd", year: "2025", project: "Project Naksatra" },
+        { competition: "Diamond Challenge", award: "Semifinalist", year: "2025", project: "Team SymBioFlow" },
+        { competition: "IRIS", award: "Honourable Mention", year: "2025", project: "Project Naksatra" },
+        { competition: "RWDC", award: "International 2nd", year: "2024", project: "Frigidus Ignis" },
+        { competition: "RWDC", award: "International 2nd", year: "2023", project: "Project Naksatra" },
+        { competition: "RWDC", award: "National 2nd", year: "2023", project: "Project Naksatra" },
         { competition: "IEEE YESIST12 - Jr Einstein Challenge, IC", award: "Preliminary 2nd, Finalists", year: "2022", project: "The MedJet by Indus-Luft Dynamics" },
         { competition: "International Science and Engineering Fair", award: "2nd Prize", year: "2022", project: "Flikcer" },
         { competition: "Ames", award: "Grade 10 Second Prize", year: "2022", project: "Swastika 141919" },
