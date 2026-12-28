@@ -5,7 +5,7 @@ window.aerossData = {
             members: [
                 { name: "Farzooque Hasan", role: "CHANCELLOR", image: "members 25/XI-Farzooque.jpg", socials: { github: "https://github.com/FarzooqueHasan", email: "mailto:farzooquehasan@gmail.com" } },
                 { name: "Tarushi Tomar", role: "PRESIDENT", image: "members 25/XII-Tarushi.jpeg", socials: { instagram: "https://www.instagram.com/t4rushi.unrendered/", spotify: "https://open.spotify.com/user/314ipmyt62uzmajordk4fg3pwrmi", pinterest: "https://www.pinterest.com/t4rushi/", bereal: "https://bere.al/t4rushiiiiii" } },
-                { name: "Siddhharth Srivastava", role: "PRESIDENT", image: "members 25/XII-Sid.jpeg", socials: { instagram: "https://www.instagram.com/do_i._.care", email: "mailto:siddharth2539@gmail.com", spotify: "https://open.spotify.com/user/cfcfh4aukeny6nrgjnvdl7nu0?si=Y90W8fZtR-yacn1kFN4xRA", github: "https://github.com/upbeat25yt" } },
+                { name: "Siddharth Srivastava", role: "PRESIDENT", image: "members 25/XII-Sid.jpeg", socials: { instagram: "https://www.instagram.com/do_i._.care", email: "mailto:siddharth2539@gmail.com", spotify: "https://open.spotify.com/user/cfcfh4aukeny6nrgjnvdl7nu0?si=Y90W8fZtR-yacn1kFN4xRA", github: "https://github.com/upbeat25yt" } },
                 { name: "Anant Jha", role: "VICE-PRESIDENT", image: "members 25/XII-Anant.webp", socials: { email: "mailto:anant282009@gmail.com", discord: "https://www.discordapp.com/users/anant._." } },
                 { name: "Ryaan Namit Jain", role: "VICE-PRESIDENT", image: "members 25/XI- Ryaan.jpg", socials: { linkedin: "", instagram: "https://www.instagram.com/ryaannamitjain_/", email: "mailto:ryaannamitjain@gmail.com" } },
                 { name: "Aarav Anand", role: "HONORARY PRESIDENT", image: "members/Blank.jpg", socials: { linkedin: "https://www.linkedin.com/in/aarav-anand-b24b36358", instagram: "https://www.instagram.com/aaravanandd", email: "mailto:aaravanand0301@gmail.com" } },
@@ -17,8 +17,8 @@ window.aerossData = {
         {
             year: "Class XI",
             members: [
+                { name: "Manya Gupta", role: "SENIOR MEMBER", image: "members 25/XI-Manya.jpeg", socials: { linkedin: "", email: "mailto:manyagupta005@gmail.com", spotify: "https://open.spotify.com/user/mjoq1ex9c50ekshp5aqg09bxe?si=7xDITamTQVyLHI5dAIqpPA" } },
                 { name: "Kiara Kapoor", role: "SENIOR MEMBER", image: "members 25/X- Kiara.jpeg", socials: { linkedin: "https://www.linkedin.com/in/kiara-kapoor-a1ab43394", email: "mailto:kiarakapoorlibra@gmail.com", github: "https://github.com/KapoorKiara" } },
-                { name: "Manya Gupta", role: "SENIOR MEMBER", image: "members 25/XI-Manya.jpg", socials: { linkedin: "", email: "mailto:manyagupta005@gmail.com", spotify: "https://open.spotify.com/user/mjoq1ex9c50ekshp5aqg09bxe?si=7xDITamTQVyLHI5dAIqpPA" } },
                 { name: "Arshia Barsain", role: "SENIOR MEMBER", image: "members 25/X-Arshia.jpg", socials: { spotify: "https://open.spotify.com/user/y32mtd1gx22w0zhy2pnrh94oz?si=kamc1wHuQc-5ap4qmmKdXA", instagram: "https://www.instagram.com/ft.arshiiaa/", email: "mailto:arshiabarsain@gmail.com" } },
                 { name: "Ayaan Bhakar", role: "MEMBER", image: "", socials: { linkedin: "", instagram: "", email: "" } },
                 { name: "Showaiz Noor Ahmad", role: "MEMBER", image: "members 25/X- Showaiz.jpg", socials: { linkedin: "", instagram: "", email: "" } },
