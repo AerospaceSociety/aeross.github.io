@@ -268,7 +268,7 @@ window.aerossData = {
             members: [
                 { name: "Mollika Basu", role: "PRESIDENT" },
                 { name: "Khushboo Jain", role: "PRESIDENT" },
-                { name: "Meher Gulati", role: "VICE PRESIDENT" },
+                { name: "Meher` Gulati", role: "VICE PRESIDENT" },
                 { name: "Raghav Mantri", role: "SECRETARY" },
                 { name: "Ankit Pant", role: "SECRETARY" },
                 { name: "Rahul J Saxena", role: "MEMBER" },
@@ -316,10 +316,10 @@ window.aerossData = {
     achievements: [
         { competition: "NSS", award: "International 2nd", year: "2025", project: "Project Naksatra" },
         { competition: "Diamond Challenge", award: "Semifinalist", year: "2025", project: "Team SymBioFlow" },
-        { competition: "IRIS", award: "Honourable Mention", year: "2025", project: "Project Naksatra" },
+        { competition: "IRIS", award: "Honourable Mention", year: "2025", project: "" },
         { competition: "RWDC", award: "International 2nd", year: "2024", project: "Frigidus Ignis" },
-        { competition: "RWDC", award: "International 2nd", year: "2023", project: "Project Naksatra" },
-        { competition: "RWDC", award: "National 2nd", year: "2023", project: "Project Naksatra" },
+        { competition: "RWDC", award: "International 2nd", year: "2023", project: "" },
+        { competition: "RWDC", award: "National 2nd", year: "2023", project: "" },
         { competition: "IEEE YESIST12 - Jr Einstein Challenge, IC", award: "Preliminary 2nd, Finalists", year: "2022", project: "The MedJet by Indus-Luft Dynamics" },
         { competition: "International Science and Engineering Fair", award: "2nd Prize", year: "2022", project: "Flikcer" },
         { competition: "Ames", award: "Grade 10 Second Prize", year: "2022", project: "Swastika 141919" },
