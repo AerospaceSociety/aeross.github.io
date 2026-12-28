@@ -268,7 +268,7 @@ window.aerossData = {
             members: [
                 { name: "Mollika Basu", role: "PRESIDENT" },
                 { name: "Khushboo Jain", role: "PRESIDENT" },
-                { name: "Mayank Gulati", role: "VICE PRESIDENT" },
+                { name: "Meher Gulati", role: "VICE PRESIDENT" },
                 { name: "Raghav Mantri", role: "SECRETARY" },
                 { name: "Ankit Pant", role: "SECRETARY" },
                 { name: "Rahul J Saxena", role: "MEMBER" },
